@@ -15,7 +15,7 @@ session用`v3.LeaseID`作为唯一标识。
 
 第一个tx相当于是做一个入队操作，队列按照create revision排列，队头是leader，依次做backup。这个机制避免[惊群效应](https://en.wikipedia.org/wiki/Thundering_herd_problem)。
 
-关于[split-brain](https://en.wikipedia.org/wiki/Split-brain_(computing))的描述参考：https://etcd.io/docs/v3.4/op-guide/failures/，对于sdk使用者，我们认为etcd帮我们解决掉了这个问题。
+关于[split-brain](https://en.wikipedia.org/wiki/Split-brain_(computing))的描述参考：[etcd文档](https://etcd.io/docs/v3.4/op-guide/failures/)，对于sdk使用者，我们认为etcd帮我们解决掉了这个问题。
 
 # 相关文档
 https://github.com/etcd-io/etcd/blob/v3.4.15/Documentation/learning/why.md  
